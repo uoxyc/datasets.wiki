@@ -3,6 +3,9 @@
 
 [bee_dataset_dataset_builder.py](https://github.com/tensorflow/datasets/blob/master/tensorflow_datasets/datasets/bee_dataset/bee_dataset_dataset_builder.py)
 
+<img width="2400" height="1500" alt="image" src="https://github.com/user-attachments/assets/27b00690-4762-41e3-96dd-99e5e823d173" />
+
+
 Readme.md content at https://github.com/tensorflow/datasets/blob/master/tensorflow_datasets/datasets/bee_dataset
 
 
